@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevivalNet | Setup Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video autoplay loop muted playsinline id="bg-video"><source src="assets/background.mp4" type="video/mp4"></video>
+    <div class="overlay"></div>
+    <nav>
+        <a href="index.html" class="logo">REVIVAL<span>NET</span></a>
+        <div class="links">
+            <a href="index.html">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="setup.html" class="active">Setup Guide</a><a href="credits.html">Credits</a><a href="owners.html">Owners</a><a href="safety.html">Safety</a><a href="faq.html">FAQ</a><a href="support.html">Support</a><a href="#" class="btn-nav discord-link">Discord</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>How The App Works</h1>
+        <p>Understanding DNS and safe network routing.</p>
+    </header>
+
+    <section class="container">
+        <div class="content-box glass border-red">
+            <h3>The Magic of DNS (Domain Name System)</h3>
+            <p>When a PS3 game tries to go online, it asks Sony's servers for permission. A "Revival Server" works by intercepting that request. By changing your PS3's DNS setting, your console is tricked into asking the private server for permission instead of Sony.</p>
+        </div>
+        
+        <div class="content-box glass mt-20">
+            <h3>How RevivalNet Handles It</h3>
+            <ul class="styled-list">
+                <li><strong>Manual Override:</strong> Instead of making you type 10-digit IP addresses into your XMB settings, RevivalNet writes the DNS directly to your PS3's registry (<code>xRegistry.sys</code>).</li>
+                <li><strong>Auto-Restore:</strong> If you want to go back to official PSN or normal internet, RevivalNet includes a button to restore your original DNS settings instantly.</li>
+                <li><strong>Safety First:</strong> We only change the Primary and Secondary DNS. We do not touch your IP address, Subnet Mask, or MAC address.</li>
+            </ul>
+        </div>
+
+        <div class="content-box glass mt-20">
+            <h3>What happens after I click Play?</h3>
+            <p>Once the DNS is applied, the app downloads the specific patch file (<code>.pkg</code>) for that game. This patch tells the game exactly which server to connect to. After the patch installs, you simply launch the game, and you are online.</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 RevivalNet. All Rights Reserved. | <a href="legal.html" style="color:var(--primary-red);">Legal</a> | <a href="privacy.html" style="color:var(--primary-red);">Privacy</a></p>
+    </footer>
+    <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
