@@ -1,22 +1,18 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Status Text
     const statusEl = document.getElementById('status-text');
     if (statusEl) statusEl.innerText = config.statusText;
 
-    // 2. Discord Links
     document.querySelectorAll('.discord-link').forEach(btn => {
         btn.href = config.discordLink;
         btn.target = "_blank";
     });
 
-    // 3. Download Button
     const downloadBtn = document.getElementById('download-btn');
     if (downloadBtn) {
         downloadBtn.href = config.downloadLink;
         downloadBtn.target = "_blank";
     }
 
-    // 4. Update Timeline (Home Page)
     const timelineContainer = document.getElementById('timeline-container');
     if (timelineContainer) {
         config.updates.forEach((update, index) => {
@@ -32,7 +28,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 5. Scroll Reveal Animation for all containers
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
