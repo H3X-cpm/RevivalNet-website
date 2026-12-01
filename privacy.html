@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevivalNet | Privacy Policy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video autoplay loop muted playsinline id="bg-video"><source src="assets/background.mp4" type="video/mp4"></video>
+    <div class="overlay"></div>
+    <nav>
+        <a href="index.html" class="logo">REVIVAL<span>NET</span></a>
+        <div class="links">
+            <a href="index.html">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="setup.html">Setup Guide</a><a href="credits.html">Credits</a><a href="owners.html">Owners</a><a href="safety.html">Safety</a><a href="faq.html">FAQ</a><a href="support.html">Support</a><a href="#" class="btn-nav discord-link">Discord</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Privacy Policy</h1>
+        <p>Your console, your data, your rules.</p>
+    </header>
+
+    <section class="container">
+        <div class="content-box glass border-red">
+            <h3>1. Data Collection (Or Lack Thereof)</h3>
+            <p>RevivalNet does <strong>not</strong> collect personal data. We do not track your IP address, PSN ID, MAC address, or console serial number. The app operates purely by fetching a public catalog file and downloading patches.</p>
+        </div>
+
+        <div class="content-box glass mt-20">
+            <h3>2. How We Use the Cloud</h3>
+            <p>When you open the app, it pings our cloud server to download a JSON file containing server information. This is a standard HTTP GET request. We do not log these requests to track individual users.</p>
+        </div>
+
+        <div class="content-box glass mt-20">
+            <h3>3. Discord Webhooks</h3>
+            <p>If you click the "Request Update" button in the app, a webhook is sent to our Discord server. This webhook contains the name of the game you requested an update for, but <strong>does not contain any of your personal info</strong>.</p>
+        </div>
+
+        <div class="content-box glass mt-20">
+            <h3>4. Third-Party Servers</h3>
+            <p>Once you apply a DNS and launch a game, you are connecting to a third-party revival server. Their privacy policies apply. RevivalNet is not responsible for how server owners handle your connection.</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 RevivalNet. All Rights Reserved. | <a href="legal.html" style="color:var(--primary-red);">Legal</a> | <a href="privacy.html" style="color:var(--primary-red);">Privacy</a></p>
+    </footer>
+    <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
