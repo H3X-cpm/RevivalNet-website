@@ -1,0 +1,21 @@
+{
+  "name": "RevivalNet",
+  "short_name": "RevivalNet",
+  "description": "The Ultimate PS3 Homebrew Hub for Online Revival",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#FF0000",
+  "icons": [
+    {
+      "src": "assets/banner.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/banner.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
