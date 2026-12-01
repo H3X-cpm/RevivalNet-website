@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevivalNet | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video autoplay loop muted playsinline id="bg-video"><source src="assets/background.mp4" type="video/mp4"></video>
+    <div class="overlay"></div>
+
+    <nav>
+        <a href="index.html" class="logo">REVIVAL<span>NET</span></a>
+        <div class="links">
+            <a href="index.html" class="active">Home</a>
+            <a href="features.html">Features</a>
+            <a href="owners.html">Owners</a>
+            <a href="safety.html">Safety</a>
+            <a href="faq.html">FAQ</a>
+            <a href="legal.html">Legal</a>
+            <a href="support.html">Support</a>
+            <a href="#" class="btn-nav discord-link">Join Discord</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <img src="assets/banner.png" alt="RevivalNet Banner" class="banner-img">
+        <h1 class="glitch">REVIVALNET</h1>
+        <h2 class="kanji">復活の網</h2>
+        <p class="subtitle">All Player-Made PS3 Revival Servers. One Hub.</p>
+        <div class="status-badge"><span class="dot"></span> <span id="status-text">Loading...</span></div>
+        <div class="hero-buttons">
+            <a href="#" id="download-btn" class="btn primary">Download .PKG</a>
+            <a href="features.html" class="btn secondary">Explore App</a>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">The Mission <span>(目的)</span></h2>
+        <div class="content-box glass border-red">
+            <p><strong>RevivalNet</strong> is a custom homebrew application designed exclusively for jailbroken PlayStation 3 consoles. For years, finding a working revival server meant digging through old Reddit threads, Google Sheets, and scattered Discord servers. It was a fragmented, exhausting experience.</p>
+            <p>We solve this by acting as a visual, community-driven storefront. Browse games, check live server statuses, apply DNS automatically, and download patch files—all in one place without the headaches.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">Update Logs <span>(更新履歴)</span></h2>
+        <div class="timeline" id="timeline-container"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 RevivalNet. All Rights Reserved.</p>
+        <p class="japanese">全てのプレイヤー制作PS復活サーバー</p>
+    </footer>
+    <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
